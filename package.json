@@ -39,11 +39,11 @@
   "license": "MIT",
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.10",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/inter": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "@pagefind/default-ui": "^1.6.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "pagefind": "^1.6.0",
     "satteri": "^0.11.7"
   },
