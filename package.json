@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "SQL Injection Knowledge Base",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -38,43 +38,42 @@
   "author": "WebsecLabs",
   "license": "MIT",
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.10",
-    "@astrojs/sitemap": "^3.7.6",
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
     "@pagefind/default-ui": "^1.6.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.1",
     "pagefind": "^1.6.0",
     "satteri": "^0.11.7"
   },
   "overrides": {
     "yaml": "2.9.1",
     "katex": "^0.19.0",
-    "minimatch": "^11.0.3",
-    "re2js": "^2.9.1"
+    "css-what": "^8.1.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.0",
     "astro-eslint-parser": "^3.2.0",
     "cross-env": "^10.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "markdownlint-cli": "^0.50.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
-    "stylelint": "^18.1.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-7": "npm:typescript@^7.0.2",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.0"
   },
   "allowScripts": {
