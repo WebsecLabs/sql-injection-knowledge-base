@@ -46,7 +46,7 @@ Built with:
 
 ## Requirements
 
-- Node.js 24.0.0 or later (24.x LTS recommended and tested)
+- Node.js 26.0.0 or later (26.x LTS recommended and tested)
 - npm (bundled with Node.js; no separate installation required)
 
 ## Installation
