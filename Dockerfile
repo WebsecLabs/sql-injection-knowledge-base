@@ -1,7 +1,7 @@
 # NGINX-maintained image that runs nginx as an unprivileged user (uid 101).
 # Pulled from NGINX's ECR Public mirror rather than Docker Hub, whose
 # anonymous pull limit breaks CI on shared runners. Same image and digest.
-FROM public.ecr.aws/nginx/nginx-unprivileged:1.31.10-alpine@sha256:2f67b750ab262c5821e067286dd0dc1adaee0ee8418fbe4956e751ac614b668a
+FROM public.ecr.aws/nginx/nginx-unprivileged:1.31.11-alpine@sha256:49e1d0154e09907c0042c8ac6c48b760c3f1a36d0859bbe29be7738134d794b8
 
 # Copy custom nginx config
 COPY nginx.conf /etc/nginx/nginx.conf
