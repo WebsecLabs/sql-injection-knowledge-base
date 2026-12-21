@@ -40,10 +40,10 @@
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@pagefind/default-ui": "^1.6.0",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "pagefind": "^1.6.0",
     "satteri": "^0.11.7"
   },
